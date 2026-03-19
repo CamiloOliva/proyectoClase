@@ -1,0 +1,1 @@
+<h1>Productos</h1>@foreach($products as $p)<div><h3>{{ $p->name }}</h3><p>{{ $p->price }}</p><a href='/products/{{ $p->id }}'>Ver</a></div>@endforeach

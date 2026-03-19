@@ -1,0 +1,1 @@
+<h1>Crear</h1><form method='POST' action='/products'>@csrf<input name='name'><input name='price'><button>Guardar</button></form>
